@@ -1,0 +1,13 @@
+{
+  "name": "campus-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Campus Info Platform",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "mysql2": "^3.6.5"
+  }
+}

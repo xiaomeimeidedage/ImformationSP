@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+ ~ Copyright (c) 2010, 2013 Sonatype, Inc.
+ ~ All rights reserved. This program and the accompanying materials
+ ~ are made available under the terms of the Eclipse Public License v1.0
+ ~ which accompanies this distribution, and is available at
+ ~ http://www.eclipse.org/legal/epl-v10.html
+ ~
+ ~ Contributors:
+ ~    Sonatype, Inc. - initial API and implementation
+-->
+
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>org.eclipse.aether</groupId>
+  <artifactId>aether</artifactId>
+  <version>0.9.0.M2</version>
+  <packaging>pom</packaging>
+
+  <name>Aether</name>
+  <description>
+    The parent and aggregator for the repository system.
+  </description>
+  <url>http://www.eclipse.org/aether/</url>
+  <inceptionYear>2010</inceptionYear>
+
+  <organization>
+    <name>The Eclipse Foundation</name>
+    <url>http://www.eclipse.org/</url>
+  </organization>
+
+  <mailingLists>
+    <mailingList>
+      <name>Aether Developer List</name>
+      <subscribe>https://dev.eclipse.org/mailman/listinfo/aether-dev</subscribe>
+      <unsubscribe>https://dev.eclipse.org/mailman/listinfo/aether-dev</unsubscribe>
+      <post>aether-dev@eclipse.org</post>
+      <archive>http://dev.eclipse.org/mhonarc/lists/aether-dev/</archive>
+    </mailingList>
+    <mailingList>
+      <name>Aether User List</name>
+      <subscribe>https://dev.eclipse.org/mailman/listinfo/aether-users</subscribe>
+      <unsubscribe>https://dev.eclipse.org/mailman/listinfo/aether-users</unsubscribe>
+      <post>aether-users@eclipse.org</post>
+      <archive>http://dev.eclipse.org/mhonarc/lists/aether-users/</archive>
+    </mailingList>
+    <mailingList>
+      <name>Aether Commit Notification List</name>
+      <subscribe>https://dev.eclipse.org/mailman/listinfo/aether-commit</subscribe>
+      <unsubscribe>https://dev.eclipse.org/mailman/listinfo/aether-commit</unsubscribe>
+      <archive>http://dev.eclipse.org/mhonarc/lists/aether-commit/</archive>
+    </mailingList>
+    <mailingList>
+      <name>Aether CI Notification List</name>
+      <subscribe>https://dev.eclipse.org/mailman/listinfo/aether-build</subscribe>
+      <unsubscribe>https://dev.eclipse.org/mailman/listinfo/aether-build</unsubscribe>
+      <archive>http://dev.eclipse.org/mhonarc/lists/aether-build/</archive>
+    </mailingList>
+  </mailingLists>
+
+  <scm>
+    <connection>scm:git:git://git.eclipse.org/gitroot/aether/aether-core.git</connection>
+    <developerConnection>scm:git:ssh://git.eclipse.org/gitroot/aether/aether-core.git</developerConnection>
+    <url>http://git.eclipse.org/c/aether/aether-core.git/tree/</url>
+  </scm>
+
+  <issueManagement>
+    <system>bugzilla</system>
+    <url>https://bugs.eclipse.org/bugs/buglist.cgi?query_format=specific&amp;order=relevance+desc&amp;bug_status=__open__&amp;product=Aether</url>
+  </issueManagement>
+
+  <ciManagement>
+    <system>Hudson</system>
+    <url>https://hudson.eclipse.org/hudson/job/aether-core-nightly/</url>
+  </ciManagement>
+
+  <distributionManagement>
+    <repository>
+      <id>sonatype-nexus-staging</id>
+      <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+    </repository>
+    <snapshotRepository>
+      <id>${sonatypeOssDistMgmtSnapshotsId}</id>
+      <url>${sonatypeOssDistMgmtSnapshotsUrl}</url>
+    </snapshotRepository>
+  </distributionManagement>
+
+  <licenses>
+    <license>
+      <name>Eclipse Public Lic
